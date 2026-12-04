@@ -1,0 +1,17 @@
+/* Keep pagination links visibly raised until they are pressed. */
+.retro-pagination > a,
+.retro-pagination > a:hover {
+  box-shadow: inset 1px 1px 0 var(--retro-border-light),
+    inset -1px -1px 0 var(--retro-border-dark),
+    2px 2px 0 var(--retro-border-dark);
+}
+
+.retro-pagination > a:active {
+  transform: translate(2px, 2px);
+  box-shadow: inset -1px -1px 0 var(--retro-border-light),
+    inset 1px 1px 0 var(--retro-border-dark);
+}
+
+.retro-nav > a[href$="/about/"] {
+  order: 1;
+}

@@ -14,9 +14,14 @@ capitalizeListTitles = false
   pagerSize = 6
 
 [[menus.main]]
-  name = "Marp"
+  name = "Slideshow"
   url = "/marp/"
   weight = 30
+
+[[menus.main]]
+  name = "About"
+  url = "/about/"
+  weight = 40
 
 [params]
   description = "Notes on building interfaces that look like 1995 and behave like today."

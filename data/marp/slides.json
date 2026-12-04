@@ -6,7 +6,7 @@
     "output": "static/marp/hoi4Clone/index.html"
   },
   {
-    "title": "**kenoma**",
+    "title": "Kenoma",
     "source": "slides/kenoma-pitch.md",
     "url": "/marp/kenoma-pitch/",
     "output": "static/marp/kenoma-pitch/index.html"

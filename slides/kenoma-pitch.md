@@ -8,7 +8,7 @@ paginate: true
 
 <!-- _class: lead -->
 
-# **kenoma**
+# Kenoma
 ## *Bản pitch — Game Designer → Game Leader*
 ### Archive of Two Truths · Survival Horror · Philosophical Tragedy
 
